@@ -1,0 +1,167 @@
+/*** Header ***/
+.headline .lead {display: none;}
+h5.title-bg button {display: none;}
+
+
+/*** Gallery ***/
+.gallery-hover-6col {width:140px; height:114px;}
+.gallery-hover-4col {width:220px; height:180px;}
+.gallery-hover-3col {width:300px; height:243px;}
+.gallery-hover-4col-cir {width:220px; height:220px;}
+.gallery-hover-4col-cir .gallery-icons {top: 42%; left:29%;}
+
+li.span4 .project-details {
+	-o-text-overflow: ellipsis;
+    text-overflow:    ellipsis;
+    overflow:hidden;
+    white-space:nowrap;
+    width: 280px;
+	}
+li.span3 .project-details {
+    -o-text-overflow: ellipsis;
+    text-overflow:    ellipsis;
+    overflow:hidden;
+    white-space:nowrap;
+    width: 200px;
+	}
+li.span2 .project-details {
+    -o-text-overflow: ellipsis;
+    text-overflow:    ellipsis;
+    overflow:hidden;
+    white-space:nowrap;
+    width: 120px;
+	}
+
+/*** Flexslider ***/
+.flex-direction-nav a {margin: 0px 0px 0px 0px;}
+.flex-direction-nav .flex-next {background-position: 100% 0; right: 20px; }
+.flex-direction-nav .flex-prev {left: 20px;}
+.flexslider:hover .flex-next {opacity: 0.8; right: 20px;}
+.flexslider:hover .flex-prev {opacity: 0.8; left: 20px;}
+
+
+/*** Blog ***/
+#blogCarousel .carousel-inner .item a img {margin-right: 90px;}
+.post-info h4 {clear:both;}
+.blog-details-preview {display: none; border:1px solid #000;}
+.blog-post-hover {width:220px; height:179px;}
+.blog-post-hover a{ font-size: 20px; line-height: 24px;}
+.sidebar iframe {width:300px;}
+.post-data-3 {display:none;}
+.post-data li {padding: 0px 7px;}
+
+
+/*** MISC ***/
+.client-logos li:first-child {display: none;}
+.img-feed li a {width:60px; height:60px; display: block;}
+
+
+/*text button effect*/
+.screen-reader-text {
+  position: absolute;
+  top: -9999px;
+  left: -9999px;
+}
+
+@font-face {
+  font-family: 'fontello';
+  src: url('http://css-tricks.com/examples/RoundButtons/fonts/fontello.eot');
+  src: url('http://css-tricks.com/examples/RoundButtons/fonts/fontello.eot?#iefix') format('embedded-opentype'),
+       url('http://css-tricks.com/examples/RoundButtons/fonts/fontello.woff') format('woff'),
+       url('http://css-tricks.com/examples/RoundButtons/fonts/fontello.ttf') format('truetype'),
+       url('http://css-tricks.com/examples/RoundButtons/fonts/fontello.svg#fontello') format('svg');
+  font-weight: normal; font-style: normal;
+}
+
+[class*="icon-"] {
+  font-family: 'fontello';
+  font-style: normal;
+  font-size: 3em;
+  speak: none;
+}
+
+.icon-home:after     { content: "\2302"; } 
+.icon-cog:after      { content: "\2699"; } 
+.icon-cw:after       { content: "\27f3"; } 
+.icon-location:after { content: "\e724"; } 
+
+* { 
+  -webkit-box-sizing: border-box; 
+  -moz-box-sizing:    border-box; 
+  box-sizing:         border-box; 
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  background: #f7f7f7 url(http://css-tricks.com/examples/RoundButtons/images/bg.png) repeat center top;
+}
+
+.nav {
+  list-style: none;
+  text-align: center;
+}
+
+.nav li {
+  position: relative;
+  display: inline-block;
+  margin-right: -4px;
+}
+
+.nav li:before {
+  content: "";
+  display: block;
+  border-top: 1px solid #ddd;
+  border-bottom: 1px solid #fff;
+  width: 100%;
+  height: 1px;
+  position: absolute;
+  top: 50%;
+  z-index: -1;
+}
+
+.nav a:link, .nav a:visited {
+  display: block;
+  text-decoration: none;
+  background-color: #f7f7f7;
+  background-image: -webkit-gradient(linear, left top, left bottom, from(#f7f7f7), to(#e7e7e7));
+  background-image: -webkit-linear-gradient(top, #f7f7f7, #e7e7e7); 
+  background-image: -moz-linear-gradient(top, #f7f7f7, #e7e7e7); 
+  background-image: -ms-linear-gradient(top, #f7f7f7, #e7e7e7); 
+  background-image: -o-linear-gradient(top, #f7f7f7, #e7e7e7); 
+  color: #a7a7a7;
+  margin: 36px;
+  width: 144px;
+  height: 144px;
+  position: relative;
+  text-align: center;
+  line-height: 144px;
+  border-radius: 50%;
+  box-shadow: 0px 3px 8px #aaa, inset 0px 2px 3px #fff;
+  border: solid 1px transparent;
+}
+
+.nav a:before {
+  content: "";
+  display: block;
+  background: #fff;
+  border-top: 2px solid #ddd;
+  position: absolute;
+  top: -18px;
+  left: -18px;
+  bottom: -18px;
+  right: -18px;
+  z-index: -1;
+  border-radius: 50%;
+  box-shadow: inset 0px 8px 48px #ddd;
+}
+
+.nav a:active {
+  box-shadow: 0px 3px 4px #aaa inset, 0px 2px 3px #fff;
+}
+
+.nav a:hover {
+  text-decoration: none;
+  color: #555;
+  background: #f5f5f5;
+}

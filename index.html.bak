@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="Generator" content="EditPlus®">
+  <meta name="Author" content="ommat">
+  <meta name="Keywords" content="iru">
+  <meta name="Description" content="eagle">
+
+	<link rel="stylesheet" href="css/button_menu.css">
+	<link rel="stylesheet" href="css/prettyPhoto.css" />
+	<!--
+	<link rel="stylesheet" href="css/bootstrap-responsive.css">
+	
+	<link rel="stylesheet" href="css/flexslider.css" />
+	<link rel="stylesheet" href="css/custom-styles.css">
+	-->
+
+  <title>the homepage</title>
+ </head>
+ <body>
+	<table border=0 width=100%>
+		<tr height=50>
+			<td width=100% colspan=6>
+			</td>
+		</tr>
+		<tr height=5>
+			<td width=100% colspan=6>
+				<img src="./images/redline.png">
+			</td>
+		</tr>
+		<tr height=5>
+			<td width=100% colspan=6>
+			</td>
+		</tr>
+		<tr height=300>
+			<td width=100% colspan=6>
+				<img src="./images/image_header2.jpg">
+			</td>
+		</tr>
+		<tr height=100>
+			<td width=100>
+				<center><a href="#"><span class="btn_menu">Beranda</span></a></center>
+			</td>
+			<td width=100>
+				<center><a href="#"><span class="btn_menu">Travel</span></a></center>
+			</td>
+			<td width=100>
+				<center><a href="#"><span class="btn_menu">Sekolah&nbspPerhotelan</span></a></center>
+			</td>
+			<td width=100>
+				<center><a href="#"><span class="btn_menu">Salon</span></a></center>
+			</td>
+			<td width=100>
+				<center><a href="#"><span class="btn_menu">Rumah&nbspProduksi</span></a></center>
+			</td>
+			<td width=*>
+			</td>
+		</tr>
+		<tr height=500 bgcolor=#000000 valign="top">
+			<td bgcolor=#000000 align="center" width=100>
+				<br>
+				<div class="tilt pic">
+					<img src="./images/snap20.jpg" alt="car">
+				</div>
+			</td>
+			<td colspan=5 bgcolor=#000000>8
+			</td>
+		</tr>
+	</table>
+ </body>
+</html>
